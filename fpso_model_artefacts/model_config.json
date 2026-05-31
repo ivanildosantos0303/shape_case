@@ -1,0 +1,16 @@
+{
+  "model_version": "v1",
+  "best_model": "LightGBM",
+  "prediction_horizon_cycles": 7,
+  "alarm_threshold": 0.01,
+  "windows": [
+    5,
+    20
+  ],
+  "k_features": 30,
+  "drift_hellinger_warn": 0.15,
+  "drift_hellinger_alert": 0.25,
+  "perf_prauc_floor": 0.4,
+  "fnr_max": 0.2,
+  "retrain_min_new_events": 3
+}
